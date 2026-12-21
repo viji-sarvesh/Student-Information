@@ -1,0 +1,55 @@
+
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    background-color: #2457a7;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Section Heading */
+h2 {
+    color: #2457a7;
+    border-bottom: 2px solid #2457a7;
+    padding-bottom: 8px;
+}
+
+/* Student Information Container */
+.container {
+    max-width: 650px;
+    background-color: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Paragraph Styling */
+p {
+    font-size: 16px;
+    color: #333333;
+    padding: 8px;
+    background-color: #f5f7fa;
+    border-radius: 5px;
+}
+
+/* Highlight Labels */
+b {
+    color: #2457a7;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #666666;
+    margin-top: 25px;
+}
